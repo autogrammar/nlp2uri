@@ -121,6 +121,7 @@ def run_stdio(*, adapter: McpAdapter | None = None) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="nlp2uri-mcp")
+    parser.add_argument("-V", "--version", action="version", version=f"%(prog)s {__version__}")
     parser.parse_args(argv)
     return run_stdio()
 
