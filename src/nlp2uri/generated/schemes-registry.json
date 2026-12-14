@@ -1,0 +1,527 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "access",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "access",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "access://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "app",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "app",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "app://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "artifact",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "artifact",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "artifact://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "command",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "command",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "command://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "container",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "container",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "container://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "conversation",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "conversation",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "conversation://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "deploy",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "deploy",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "deploy://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "desktop_screenshot",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "desktop_screenshot",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "desktop_screenshot://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "desktop_window",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "desktop_window",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "desktop_window://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "device",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "device",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "device://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "endpoint",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "endpoint",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "endpoint://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "environment",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "environment",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "environment://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "file",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "file",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "file://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "getv",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "getv",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "getv://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "http",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "http",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "http://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "ide",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "ide",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "ide://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "ide_chat",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "ide_chat",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "ide_chat://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "ide_command",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "ide_command",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "ide_command://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "koru_control",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "koru_control",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "koru_control://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "mount",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "mount",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "mount://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "process",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "process",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "process://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "resource",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "resource",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "resource://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "runtime",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "runtime",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "runtime://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "schedule",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "schedule",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "schedule://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "service",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "service",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "service://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "validation",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "validation",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "validation://connector/v1"
+    },
+    {
+      "content_sha256": "sha256:5c27d06cd430f79425a61b89dcc9681e5f66507c8465c90d65539ad0dbd6105b",
+      "digest_verified": true,
+      "effects": [
+        "read"
+      ],
+      "id": "vql",
+      "repository": "built-in",
+      "revision": "unpinned",
+      "scheme": "vql",
+      "source_id": "NLP2URI_SCHEMES",
+      "source_kind": "connector",
+      "source_path": "schemas/registry.yaml",
+      "tags": [
+        "source:nlp2uri-schemes"
+      ],
+      "transports": [],
+      "uri": "vql://connector/v1"
+    }
+  ],
+  "entry_count": 27,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "NLP2URI_SCHEMES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "src/nlp2uri/schemes.registry.policy",
+  "spec_sha256": "sha256:bae3675451fd98ad0912d7bb47e536927f4ecd4a7faf93d9db435745829b71ab",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
