@@ -1,0 +1,37 @@
+DOCUMENT NLP2URI_SCHEMES_REGISTRY
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 rules compiling autogrammar/nlp2uri URI scheme catalog"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE NLP2URI_SCHEMES
+  KIND = "connector"
+  ADAPTER = "urirun-connectors@v1"
+  ROOTS = ["schemas/registry.yaml"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION NLP2URI_SCHEMES_V1
+  SCHEMA = "wellmanifest.registry/connectors/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "src/nlp2uri/generated/schemes-registry.json"
+  ALSO_EMIT = ["toon@1"]
+  HASHES = ["artifactSha256", "semanticSha256"]
+  SORT_BY = ["scheme"]
+END
+
+RULE NLP-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE TARGET = NLP2URI_SCHEMES_V1
+DO RECORD REASON = "SECRET_OR_SYMLINK_FORBIDDEN"
+
+RULE NLP-INC-001 TYPE REQUIRED
+WHEN ENTRY.HAS_SECRET_LITERAL = FALSE AND ENTRY.IS_SYMLINK = FALSE AND ENTRY.SCHEME != ""
+DO NORMALIZE_EFFECTS FIELD = ENTRY.EFFECTS DEFAULT = "read"
+DO INCLUDE TARGET = NLP2URI_SCHEMES_V1 TAG = "source:nlp2uri-schemes"
+
+ASSERT UNIQUE(NLP2URI_SCHEMES_V1, "scheme")
+ASSERT COUNT(NLP2URI_SCHEMES_V1) >= 20
+ASSERT ALL_HAVE(NLP2URI_SCHEMES_V1, ["source_id", "content_sha256", "scheme", "uri"])

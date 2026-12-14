@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:304eee04d7e1df99b45676f6288b8df5906834fa817779127b7b1683d7781487",
+  "entryCount": 27,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:41b8e67ad8d863d196d4e2f1e11b9a02d0d375684338dab113b92971c2f99b36",
+      "format": "toon@1",
+      "path": "src/nlp2uri/generated/schemes-registry.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "NLP2URI_SCHEMES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:0c18ba67c8c211e66b96128c1aa11e10d5f6b6540487a1a6907d0d35a810308a",
+  "source": "src/nlp2uri/schemes.registry.policy",
+  "specSha256": "sha256:bae3675451fd98ad0912d7bb47e536927f4ecd4a7faf93d9db435745829b71ab",
+  "target": "src/nlp2uri/generated/schemes-registry.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}

@@ -1,0 +1,29 @@
+# wellmanifest.registry/toon@1 projection=NLP2URI_SCHEMES_V1 schema=wellmanifest.registry/connectors/v1
+entries[27]{id,uri,source_kind,effects}:
+  access,access://connector/v1,connector,read
+  app,app://connector/v1,connector,read
+  artifact,artifact://connector/v1,connector,read
+  command,command://connector/v1,connector,read
+  container,container://connector/v1,connector,read
+  conversation,conversation://connector/v1,connector,read
+  deploy,deploy://connector/v1,connector,read
+  desktop_screenshot,desktop_screenshot://connector/v1,connector,read
+  desktop_window,desktop_window://connector/v1,connector,read
+  device,device://connector/v1,connector,read
+  endpoint,endpoint://connector/v1,connector,read
+  environment,environment://connector/v1,connector,read
+  file,file://connector/v1,connector,read
+  getv,getv://connector/v1,connector,read
+  http,http://connector/v1,connector,read
+  ide,ide://connector/v1,connector,read
+  ide_chat,ide_chat://connector/v1,connector,read
+  ide_command,ide_command://connector/v1,connector,read
+  koru_control,koru_control://connector/v1,connector,read
+  mount,mount://connector/v1,connector,read
+  process,process://connector/v1,connector,read
+  resource,resource://connector/v1,connector,read
+  runtime,runtime://connector/v1,connector,read
+  schedule,schedule://connector/v1,connector,read
+  service,service://connector/v1,connector,read
+  validation,validation://connector/v1,connector,read
+  vql,vql://connector/v1,connector,read
